@@ -1,0 +1,214 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Pepo\\programirane\\\u0420\u0430\u0437\u0440\u0430\u0431\u043E\u0442\u043A\u0430_\u043D\u0430_\u0441\u043E\u0444\u0442\u0443\u0435\u0440\\HotelApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{06DD0402-1DD2-4004-95A0-B2BAC9187262}|HotelApp\\HotelApp.csproj|d:\\pepo\\programirane\\\u0440\u0430\u0437\u0440\u0430\u0431\u043E\u0442\u043A\u0430_\u043D\u0430_\u0441\u043E\u0444\u0442\u0443\u0435\u0440\\hotelapp\\hotelapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06DD0402-1DD2-4004-95A0-B2BAC9187262}|HotelApp\\HotelApp.csproj|solutionrelative:hotelapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2AB8A728-7EEE-4C30-8C88-997E5C8D170E}|HotelApp.Data\\HotelApp.Data.csproj|d:\\pepo\\programirane\\\u0440\u0430\u0437\u0440\u0430\u0431\u043E\u0442\u043A\u0430_\u043D\u0430_\u0441\u043E\u0444\u0442\u0443\u0435\u0440\\hotelapp\\hotelapp.data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2AB8A728-7EEE-4C30-8C88-997E5C8D170E}|HotelApp.Data\\HotelApp.Data.csproj|solutionrelative:hotelapp.data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D180154-087E-44DD-AB9E-710136B8F0D1}|HotelApp.Services\\HotelApp.Services.csproj|d:\\pepo\\programirane\\\u0440\u0430\u0437\u0440\u0430\u0431\u043E\u0442\u043A\u0430_\u043D\u0430_\u0441\u043E\u0444\u0442\u0443\u0435\u0440\\hotelapp\\hotelapp.services\\services\\guestservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D180154-087E-44DD-AB9E-710136B8F0D1}|HotelApp.Services\\HotelApp.Services.csproj|solutionrelative:hotelapp.services\\services\\guestservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D180154-087E-44DD-AB9E-710136B8F0D1}|HotelApp.Services\\HotelApp.Services.csproj|d:\\pepo\\programirane\\\u0440\u0430\u0437\u0440\u0430\u0431\u043E\u0442\u043A\u0430_\u043D\u0430_\u0441\u043E\u0444\u0442\u0443\u0435\u0440\\hotelapp\\hotelapp.services\\services\\hotelservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D180154-087E-44DD-AB9E-710136B8F0D1}|HotelApp.Services\\HotelApp.Services.csproj|solutionrelative:hotelapp.services\\services\\hotelservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D180154-087E-44DD-AB9E-710136B8F0D1}|HotelApp.Services\\HotelApp.Services.csproj|d:\\pepo\\programirane\\\u0440\u0430\u0437\u0440\u0430\u0431\u043E\u0442\u043A\u0430_\u043D\u0430_\u0441\u043E\u0444\u0442\u0443\u0435\u0440\\hotelapp\\hotelapp.services\\services\\reservationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D180154-087E-44DD-AB9E-710136B8F0D1}|HotelApp.Services\\HotelApp.Services.csproj|solutionrelative:hotelapp.services\\services\\reservationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D180154-087E-44DD-AB9E-710136B8F0D1}|HotelApp.Services\\HotelApp.Services.csproj|d:\\pepo\\programirane\\\u0440\u0430\u0437\u0440\u0430\u0431\u043E\u0442\u043A\u0430_\u043D\u0430_\u0441\u043E\u0444\u0442\u0443\u0435\u0440\\hotelapp\\hotelapp.services\\services\\roomservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D180154-087E-44DD-AB9E-710136B8F0D1}|HotelApp.Services\\HotelApp.Services.csproj|solutionrelative:hotelapp.services\\services\\roomservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D180154-087E-44DD-AB9E-710136B8F0D1}|HotelApp.Services\\HotelApp.Services.csproj|d:\\pepo\\programirane\\\u0440\u0430\u0437\u0440\u0430\u0431\u043E\u0442\u043A\u0430_\u043D\u0430_\u0441\u043E\u0444\u0442\u0443\u0435\u0440\\hotelapp\\hotelapp.services\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D180154-087E-44DD-AB9E-710136B8F0D1}|HotelApp.Services\\HotelApp.Services.csproj|solutionrelative:hotelapp.services\\services\\userservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2AB8A728-7EEE-4C30-8C88-997E5C8D170E}|HotelApp.Data\\HotelApp.Data.csproj|d:\\pepo\\programirane\\\u0440\u0430\u0437\u0440\u0430\u0431\u043E\u0442\u043A\u0430_\u043D\u0430_\u0441\u043E\u0444\u0442\u0443\u0435\u0440\\hotelapp\\hotelapp.data\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2AB8A728-7EEE-4C30-8C88-997E5C8D170E}|HotelApp.Data\\HotelApp.Data.csproj|solutionrelative:hotelapp.data\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2AB8A728-7EEE-4C30-8C88-997E5C8D170E}|HotelApp.Data\\HotelApp.Data.csproj|d:\\pepo\\programirane\\\u0440\u0430\u0437\u0440\u0430\u0431\u043E\u0442\u043A\u0430_\u043D\u0430_\u0441\u043E\u0444\u0442\u0443\u0435\u0440\\hotelapp\\hotelapp.data\\models\\room.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2AB8A728-7EEE-4C30-8C88-997E5C8D170E}|HotelApp.Data\\HotelApp.Data.csproj|solutionrelative:hotelapp.data\\models\\room.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2AB8A728-7EEE-4C30-8C88-997E5C8D170E}|HotelApp.Data\\HotelApp.Data.csproj|d:\\pepo\\programirane\\\u0440\u0430\u0437\u0440\u0430\u0431\u043E\u0442\u043A\u0430_\u043D\u0430_\u0441\u043E\u0444\u0442\u0443\u0435\u0440\\hotelapp\\hotelapp.data\\models\\reservation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2AB8A728-7EEE-4C30-8C88-997E5C8D170E}|HotelApp.Data\\HotelApp.Data.csproj|solutionrelative:hotelapp.data\\models\\reservation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2AB8A728-7EEE-4C30-8C88-997E5C8D170E}|HotelApp.Data\\HotelApp.Data.csproj|d:\\pepo\\programirane\\\u0440\u0430\u0437\u0440\u0430\u0431\u043E\u0442\u043A\u0430_\u043D\u0430_\u0441\u043E\u0444\u0442\u0443\u0435\u0440\\hotelapp\\hotelapp.data\\models\\hotel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2AB8A728-7EEE-4C30-8C88-997E5C8D170E}|HotelApp.Data\\HotelApp.Data.csproj|solutionrelative:hotelapp.data\\models\\hotel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2AB8A728-7EEE-4C30-8C88-997E5C8D170E}|HotelApp.Data\\HotelApp.Data.csproj|d:\\pepo\\programirane\\\u0440\u0430\u0437\u0440\u0430\u0431\u043E\u0442\u043A\u0430_\u043D\u0430_\u0441\u043E\u0444\u0442\u0443\u0435\u0440\\hotelapp\\hotelapp.data\\models\\guest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2AB8A728-7EEE-4C30-8C88-997E5C8D170E}|HotelApp.Data\\HotelApp.Data.csproj|solutionrelative:hotelapp.data\\models\\guest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UserService.cs",
+              "DocumentMoniker": "D:\\Pepo\\programirane\\\u0420\u0430\u0437\u0440\u0430\u0431\u043E\u0442\u043A\u0430_\u043D\u0430_\u0441\u043E\u0444\u0442\u0443\u0435\u0440\\HotelApp\\HotelApp.Services\\Services\\UserService.cs",
+              "RelativeDocumentMoniker": "HotelApp.Services\\Services\\UserService.cs",
+              "ToolTip": "D:\\Pepo\\programirane\\\u0420\u0430\u0437\u0440\u0430\u0431\u043E\u0442\u043A\u0430_\u043D\u0430_\u0441\u043E\u0444\u0442\u0443\u0435\u0440\\HotelApp\\HotelApp.Services\\Services\\UserService.cs",
+              "RelativeToolTip": "HotelApp.Services\\Services\\UserService.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABUAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-26T15:57:24.044Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\Pepo\\programirane\\\u0420\u0430\u0437\u0440\u0430\u0431\u043E\u0442\u043A\u0430_\u043D\u0430_\u0441\u043E\u0444\u0442\u0443\u0435\u0440\\HotelApp\\HotelApp.Data\\Models\\User.cs",
+              "RelativeDocumentMoniker": "HotelApp.Data\\Models\\User.cs",
+              "ToolTip": "D:\\Pepo\\programirane\\\u0420\u0430\u0437\u0440\u0430\u0431\u043E\u0442\u043A\u0430_\u043D\u0430_\u0441\u043E\u0444\u0442\u0443\u0435\u0440\\HotelApp\\HotelApp.Data\\Models\\User.cs",
+              "RelativeToolTip": "HotelApp.Data\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-26T15:55:14.993Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\Pepo\\programirane\\\u0420\u0430\u0437\u0440\u0430\u0431\u043E\u0442\u043A\u0430_\u043D\u0430_\u0441\u043E\u0444\u0442\u0443\u0435\u0440\\HotelApp\\HotelApp.Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "HotelApp.Data\\AppDbContext.cs",
+              "ToolTip": "D:\\Pepo\\programirane\\\u0420\u0430\u0437\u0440\u0430\u0431\u043E\u0442\u043A\u0430_\u043D\u0430_\u0441\u043E\u0444\u0442\u0443\u0435\u0440\\HotelApp\\HotelApp.Data\\AppDbContext.cs",
+              "RelativeToolTip": "HotelApp.Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T18:28:34.432Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Reservation.cs",
+              "DocumentMoniker": "D:\\Pepo\\programirane\\\u0420\u0430\u0437\u0440\u0430\u0431\u043E\u0442\u043A\u0430_\u043D\u0430_\u0441\u043E\u0444\u0442\u0443\u0435\u0440\\HotelApp\\HotelApp.Data\\Models\\Reservation.cs",
+              "RelativeDocumentMoniker": "HotelApp.Data\\Models\\Reservation.cs",
+              "ToolTip": "D:\\Pepo\\programirane\\\u0420\u0430\u0437\u0440\u0430\u0431\u043E\u0442\u043A\u0430_\u043D\u0430_\u0441\u043E\u0444\u0442\u0443\u0435\u0440\\HotelApp\\HotelApp.Data\\Models\\Reservation.cs",
+              "RelativeToolTip": "HotelApp.Data\\Models\\Reservation.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAIwBcAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T18:27:02.63Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Guest.cs",
+              "DocumentMoniker": "D:\\Pepo\\programirane\\\u0420\u0430\u0437\u0440\u0430\u0431\u043E\u0442\u043A\u0430_\u043D\u0430_\u0441\u043E\u0444\u0442\u0443\u0435\u0440\\HotelApp\\HotelApp.Data\\Models\\Guest.cs",
+              "RelativeDocumentMoniker": "HotelApp.Data\\Models\\Guest.cs",
+              "ToolTip": "D:\\Pepo\\programirane\\\u0420\u0430\u0437\u0440\u0430\u0431\u043E\u0442\u043A\u0430_\u043D\u0430_\u0441\u043E\u0444\u0442\u0443\u0435\u0440\\HotelApp\\HotelApp.Data\\Models\\Guest.cs",
+              "RelativeToolTip": "HotelApp.Data\\Models\\Guest.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABkAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T18:26:37.762Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ReservationService.cs",
+              "DocumentMoniker": "D:\\Pepo\\programirane\\\u0420\u0430\u0437\u0440\u0430\u0431\u043E\u0442\u043A\u0430_\u043D\u0430_\u0441\u043E\u0444\u0442\u0443\u0435\u0440\\HotelApp\\HotelApp.Services\\Services\\ReservationService.cs",
+              "RelativeDocumentMoniker": "HotelApp.Services\\Services\\ReservationService.cs",
+              "ToolTip": "D:\\Pepo\\programirane\\\u0420\u0430\u0437\u0440\u0430\u0431\u043E\u0442\u043A\u0430_\u043D\u0430_\u0441\u043E\u0444\u0442\u0443\u0435\u0440\\HotelApp\\HotelApp.Services\\Services\\ReservationService.cs",
+              "RelativeToolTip": "HotelApp.Services\\Services\\ReservationService.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwAsAAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T18:40:44.965Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "RoomService.cs",
+              "DocumentMoniker": "D:\\Pepo\\programirane\\\u0420\u0430\u0437\u0440\u0430\u0431\u043E\u0442\u043A\u0430_\u043D\u0430_\u0441\u043E\u0444\u0442\u0443\u0435\u0440\\HotelApp\\HotelApp.Services\\Services\\RoomService.cs",
+              "RelativeDocumentMoniker": "HotelApp.Services\\Services\\RoomService.cs",
+              "ToolTip": "D:\\Pepo\\programirane\\\u0420\u0430\u0437\u0440\u0430\u0431\u043E\u0442\u043A\u0430_\u043D\u0430_\u0441\u043E\u0444\u0442\u0443\u0435\u0440\\HotelApp\\HotelApp.Services\\Services\\RoomService.cs",
+              "RelativeToolTip": "HotelApp.Services\\Services\\RoomService.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAwAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T18:40:18.429Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Pepo\\programirane\\\u0420\u0430\u0437\u0440\u0430\u0431\u043E\u0442\u043A\u0430_\u043D\u0430_\u0441\u043E\u0444\u0442\u0443\u0435\u0440\\HotelApp\\HotelApp\\Program.cs",
+              "RelativeDocumentMoniker": "HotelApp\\Program.cs",
+              "ToolTip": "D:\\Pepo\\programirane\\\u0420\u0430\u0437\u0440\u0430\u0431\u043E\u0442\u043A\u0430_\u043D\u0430_\u0441\u043E\u0444\u0442\u0443\u0435\u0440\\HotelApp\\HotelApp\\Program.cs",
+              "RelativeToolTip": "HotelApp\\Program.cs",
+              "ViewState": "AgIAAGIBAAAAAAAAAAApwGsBAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T18:14:52.861Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "HotelService.cs",
+              "DocumentMoniker": "D:\\Pepo\\programirane\\\u0420\u0430\u0437\u0440\u0430\u0431\u043E\u0442\u043A\u0430_\u043D\u0430_\u0441\u043E\u0444\u0442\u0443\u0435\u0440\\HotelApp\\HotelApp.Services\\Services\\HotelService.cs",
+              "RelativeDocumentMoniker": "HotelApp.Services\\Services\\HotelService.cs",
+              "ToolTip": "D:\\Pepo\\programirane\\\u0420\u0430\u0437\u0440\u0430\u0431\u043E\u0442\u043A\u0430_\u043D\u0430_\u0441\u043E\u0444\u0442\u0443\u0435\u0440\\HotelApp\\HotelApp.Services\\Services\\HotelService.cs",
+              "RelativeToolTip": "HotelApp.Services\\Services\\HotelService.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAqwBIAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T18:37:03.096Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Room.cs",
+              "DocumentMoniker": "D:\\Pepo\\programirane\\\u0420\u0430\u0437\u0440\u0430\u0431\u043E\u0442\u043A\u0430_\u043D\u0430_\u0441\u043E\u0444\u0442\u0443\u0435\u0440\\HotelApp\\HotelApp.Data\\Models\\Room.cs",
+              "RelativeDocumentMoniker": "HotelApp.Data\\Models\\Room.cs",
+              "ToolTip": "D:\\Pepo\\programirane\\\u0420\u0430\u0437\u0440\u0430\u0431\u043E\u0442\u043A\u0430_\u043D\u0430_\u0441\u043E\u0444\u0442\u0443\u0435\u0440\\HotelApp\\HotelApp.Data\\Models\\Room.cs",
+              "RelativeToolTip": "HotelApp.Data\\Models\\Room.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAQwBsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T18:25:58.816Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Hotel.cs",
+              "DocumentMoniker": "D:\\Pepo\\programirane\\\u0420\u0430\u0437\u0440\u0430\u0431\u043E\u0442\u043A\u0430_\u043D\u0430_\u0441\u043E\u0444\u0442\u0443\u0435\u0440\\HotelApp\\HotelApp.Data\\Models\\Hotel.cs",
+              "RelativeDocumentMoniker": "HotelApp.Data\\Models\\Hotel.cs",
+              "ToolTip": "D:\\Pepo\\programirane\\\u0420\u0430\u0437\u0440\u0430\u0431\u043E\u0442\u043A\u0430_\u043D\u0430_\u0441\u043E\u0444\u0442\u0443\u0435\u0440\\HotelApp\\HotelApp.Data\\Models\\Hotel.cs",
+              "RelativeToolTip": "HotelApp.Data\\Models\\Hotel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T18:25:23.015Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "GuestService.cs",
+              "DocumentMoniker": "D:\\Pepo\\programirane\\\u0420\u0430\u0437\u0440\u0430\u0431\u043E\u0442\u043A\u0430_\u043D\u0430_\u0441\u043E\u0444\u0442\u0443\u0435\u0440\\HotelApp\\HotelApp.Services\\Services\\GuestService.cs",
+              "RelativeDocumentMoniker": "HotelApp.Services\\Services\\GuestService.cs",
+              "ToolTip": "D:\\Pepo\\programirane\\\u0420\u0430\u0437\u0440\u0430\u0431\u043E\u0442\u043A\u0430_\u043D\u0430_\u0441\u043E\u0444\u0442\u0443\u0435\u0440\\HotelApp\\HotelApp.Services\\Services\\GuestService.cs",
+              "RelativeToolTip": "HotelApp.Services\\Services\\GuestService.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAYwBYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T18:39:18.098Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

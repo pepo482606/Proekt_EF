@@ -1,0 +1,15 @@
+D:\Pepo\programirane\Разработка_на_софтуер\HotelApp\HotelApp.Services\bin\Debug\net9.0\HotelApp.Services.deps.json
+D:\Pepo\programirane\Разработка_на_софтуер\HotelApp\HotelApp.Services\bin\Debug\net9.0\HotelApp.Services.dll
+D:\Pepo\programirane\Разработка_на_софтуер\HotelApp\HotelApp.Services\bin\Debug\net9.0\HotelApp.Services.pdb
+D:\Pepo\programirane\Разработка_на_софтуер\HotelApp\HotelApp.Services\bin\Debug\net9.0\HotelApp.Data.dll
+D:\Pepo\programirane\Разработка_на_софтуер\HotelApp\HotelApp.Services\bin\Debug\net9.0\HotelApp.Data.pdb
+D:\Pepo\programirane\Разработка_на_софтуер\HotelApp\HotelApp.Services\obj\Debug\net9.0\HotelApp.Services.csproj.AssemblyReference.cache
+D:\Pepo\programirane\Разработка_на_софтуер\HotelApp\HotelApp.Services\obj\Debug\net9.0\HotelApp.Services.GeneratedMSBuildEditorConfig.editorconfig
+D:\Pepo\programirane\Разработка_на_софтуер\HotelApp\HotelApp.Services\obj\Debug\net9.0\HotelApp.Services.AssemblyInfoInputs.cache
+D:\Pepo\programirane\Разработка_на_софтуер\HotelApp\HotelApp.Services\obj\Debug\net9.0\HotelApp.Services.AssemblyInfo.cs
+D:\Pepo\programirane\Разработка_на_софтуер\HotelApp\HotelApp.Services\obj\Debug\net9.0\HotelApp.Services.csproj.CoreCompileInputs.cache
+D:\Pepo\programirane\Разработка_на_софтуер\HotelApp\HotelApp.Services\obj\Debug\net9.0\HotelApp.14BD53D8.Up2Date
+D:\Pepo\programirane\Разработка_на_софтуер\HotelApp\HotelApp.Services\obj\Debug\net9.0\HotelApp.Services.dll
+D:\Pepo\programirane\Разработка_на_софтуер\HotelApp\HotelApp.Services\obj\Debug\net9.0\refint\HotelApp.Services.dll
+D:\Pepo\programirane\Разработка_на_софтуер\HotelApp\HotelApp.Services\obj\Debug\net9.0\HotelApp.Services.pdb
+D:\Pepo\programirane\Разработка_на_софтуер\HotelApp\HotelApp.Services\obj\Debug\net9.0\ref\HotelApp.Services.dll
